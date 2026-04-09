@@ -1,0 +1,69 @@
+* { box-sizing: border-box;
+margin: 0;}
+
+table { width: 100%;
+height: 100vh;
+}
+
+td { 
+height: 8vh;
+width: 5%;
+border: solid;}
+
+body { 
+   background-color: black;
+}
+
+.naometais {
+    color: rgb(111, 168, 25);
+}
+
+.Gases {
+    color: blue;
+}
+
+.metaisalcalinos {
+    color: orange;
+}
+
+.Metais  {
+    color: rgb(216, 39, 39);
+}
+
+.Semimetais {
+    color: rgb(39, 66, 39);
+}
+
+.Halogênios {
+    color: rgb(125, 125, 233);
+}
+
+.Outros {
+    color: rgb(119, 119, 119);
+}
+
+.Metaisalcalino-terrosos {
+    color: yellow;
+}
+
+.Lantanídeos {
+    color: rgb(61, 152, 236);
+}
+
+.Actinídios {
+    color: rgb(136, 90, 179);
+}
+
+.legenda {
+
+    text-align: center;
+    padding-left: 40vh;
+    color: aliceblue;
+}
+
+.tabelalista {
+    height: 8vh;
+width: 5%;
+border: solid;
+margin-left: 1000px;
+}
